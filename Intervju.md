@@ -1,4 +1,4 @@
-# Aplikacija za popisivanje plina 📝
+# 🌫️Aplikacija za popisivanje plina 📝
 Aplikacija će se sastojati iz Admin panela i User panela. 
 ***
 
