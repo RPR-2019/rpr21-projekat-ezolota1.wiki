@@ -1,0 +1,1 @@
+Popisivači bi trebali da po ovome budu treća vrsta korisnika. Oni će samo imati pristup brojilima koja nisu popisana za taj mjesec i mogućnost editovanja brojila. Pored toga ne trebaju imati nikave druge funkcionalnosti. 
